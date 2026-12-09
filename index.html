@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AndyClub – brezplačni program za atletske klube</title>
+<meta name="description" content="Računi, člani, prisotnost, soglasja in obrazci za atletske klube. Brezplačno.">
+<style>
+  :root { --p: #0f766e; --p2: #e3f5f1; --t: #1e293b; --s: #64748b; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--t); line-height: 1.55; background: #f7faf9; }
+  .ovoj { max-width: 920px; margin: 0 auto; padding: 48px 20px; }
+  .glava { display: flex; gap: 18px; align-items: center; }
+  .znak { width: 64px; height: 64px; border-radius: 16px; background: #0f9d8a; display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 28px; }
+  h1 { font-size: 2.4rem; margin: 0; letter-spacing: -.02em; }
+  .pod { color: var(--s); font-size: 1.15rem; margin: 6px 0 0; }
+  .gumb { display: inline-flex; align-items: center; gap: 10px; background: var(--p); color: #fff; padding: 16px 26px; border-radius: 12px;
+          font-weight: 700; font-size: 1.1rem; text-decoration: none; margin-top: 28px; }
+  .gumb:hover { filter: brightness(1.08); }
+  .opomba { color: var(--s); font-size: .9rem; margin-top: 10px; }
+  .mreza { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 40px; }
+  .kartica { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px; }
+  .kartica h3 { margin: 0 0 6px; font-size: 1.05rem; }
+  .kartica p { margin: 0; color: var(--s); }
+  ol { padding-left: 20px; } li { margin: 6px 0; }
+  .okvir { background: var(--p2); border-radius: 14px; padding: 18px 22px; margin-top: 40px; }
+  footer { color: var(--s); font-size: .9rem; margin-top: 48px; }
+  a { color: var(--p); }
+</style>
+</head>
+<body>
+<div class="ovoj">
+  <div class="glava"><div class="znak">A</div>
+    <div><h1>AndyClub</h1><p class="pod">Brezplačni program za atletske klube – računi, člani, prisotnost in obrazci na enem mestu.</p></div></div>
+
+  <a class="gumb" href="https://github.com/apahor-hue/andyclub/releases/latest">⬇ Prenesi za Windows</a>
+  <p class="opomba">Windows 10/11 · brezplačno za atletske klube · podatki ostanejo na vašem računalniku</p>
+
+  <div class="mreza">
+    <div class="kartica"><h3>Računi z UPN QR</h3><p>Mesečne vadnine z enim klikom, pošiljanje po e-pošti, opomini, uvoz bančnega izpiska.</p></div>
+    <div class="kartica"><h3>Člani in soglasja</h3><p>Spletna prijava, pristopna izjava, GDPR soglasja, podatki za registracijo pri zvezi.</p></div>
+    <div class="kartica"><h3>Prisotnost in trenerji</h3><p>Preglednice za trenerje, urnik, koledar za telefon, plačila trenerjem z QR kodo.</p></div>
+    <div class="kartica"><h3>Ankete in oprema</h3><p>Ankete za starše, naročila klubske opreme z velikostmi, obvestila o dogodkih.</p></div>
+    <div class="kartica"><h3>Blagajna in AJPES</h3><p>Prejemki in izdatki, letno poročilo po oznakah AOP, poročilo za LPŠ.</p></div>
+    <div class="kartica"><h3>Družinski popust</h3><p>Bratje in sestre samodejno dobijo popust; počitnice brez treningov po skupinah.</p></div>
+  </div>
+
+  <div class="okvir">
+    <h2 style="margin-top:0">Namestitev</h2>
+    <ol>
+      <li>Prenesite namestitveni program in ga zaženite. Če Windows opozori »neznan izdajatelj«: <i>Več informacij → Vseeno zaženi</i>.</li>
+      <li>Program se odpre v brskalniku. Vpišite podatke kluba in se registrirajte (ime kluba + e-pošta).</li>
+      <li>Nova verzija? Program vas sam obvesti – namestite jo čez obstoječo, podatki ostanejo.</li>
+    </ol>
+  </div>
+
+  <footer>© Andraž Pahor s.p. · <a href="zasebnost/">Pravilnik o zasebnosti</a> · Vprašanja in podpora: <a href="mailto:apahor@gmail.com">apahor@gmail.com</a></footer>
+</div>
+</body>
+</html>
